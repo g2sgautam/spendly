@@ -1,0 +1,9 @@
+[project]
+name = "expense-tracker"
+version = "0.1.0"
+description = "A web-based expense tracker application"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "flask>=3.0.0",
+]
